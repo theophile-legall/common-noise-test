@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.10
+pandas>=2.0
+matplotlib>=3.7
+jupyter
+# only needed to download the S&P 500 data at the first run
+yfinance>=0.2.66
+requests
+beautifulsoup4

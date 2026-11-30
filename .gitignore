@@ -1,0 +1,7 @@
+# Prices downloaded from Yahoo Finance (not redistributed)
+data/close_*.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+.venv/
